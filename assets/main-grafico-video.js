@@ -98,6 +98,7 @@ var e = [
         es: `Investigación etnográfica, diseño gráfico, producción y gestión`,
       },
       tools: `TouchDesigner, video mapping`,
+      youtube: `QoU1dVAbJ-o`,
       text: {
         en: `A stage installation on Santiago’s Afro-modern social dance scene and the cypher, its improvised circle. Visuals mapped in TouchDesigner react in real time to the music, so every performance is unique.`,
         es: `Instalación escénica sobre la escena local de danzas sociales afromodernas y el cypher, su círculo de improvisación. Visuales mapeadas en TouchDesigner responden en tiempo real a la música: cada performance es única.`,
@@ -25831,7 +25832,10 @@ function mu(t) {
     o = r.images
       .map(
         (e, t) =>
-          `<figure class="${t === 0 ? `wide` : e.w >= e.h ? `land` : `port`}"><img src="${e.src}" width="${e.w}" height="${e.h}" loading="${t < 2 ? `eager` : `lazy`}" alt="${ql(r.title)} — ${t + 1}"></figure>`,
+          `<figure class="${t === 0 ? `wide` : e.w >= e.h ? `land` : `port`}"><img src="${e.src}" width="${e.w}" height="${e.h}" loading="${t < 2 ? `eager` : `lazy`}" alt="${ql(r.title)} — ${t + 1}"></figure>` +
+          (t === 0 && r.youtube
+            ? `<figure class="wide yt-fig"><iframe class="yt" src="https://www.youtube-nocookie.com/embed/${r.youtube}?rel=0&playsinline=1" title="${ql(r.title)} — video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure>`
+            : ``),
       )
       .join(``);
   ((eu.innerHTML = `
@@ -25891,6 +25895,7 @@ function bu(e) {
 function xu() {
   return vu()
     ? (eu.querySelectorAll(`video`).forEach((e) => e.pause()),
+      eu.querySelectorAll(`iframe.yt`).forEach((e) => e.remove()),
       $l.classList.remove(`open`),
       tu.classList.remove(`open`),
       ($l.inert = !0),

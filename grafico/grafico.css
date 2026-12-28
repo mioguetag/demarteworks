@@ -102,6 +102,15 @@
     grid-template-columns: 36px minmax(0, 1fr) auto;
   }
 }
+/* Video de YouTube dentro de la ficha de un proyecto */
+.yt-fig .yt {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: 0;
+  background: #111;
+}
 /* Portada en celular: el nombre y la descripción quedan sobre las imágenes flotantes */
 @media (width<=600px) {
   .what {
