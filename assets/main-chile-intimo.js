@@ -32,6 +32,27 @@
 var e = [
     {
       n: `01`,
+      slug: `chile-intimo`,
+      title: `Chile íntimo`,
+      year: 2026,
+      type: `data`,
+      categories: [`interactive`, `installation`, `data`],
+      featured: !0,
+      place: `Biblioteca Nicanor Parra, Santiago de Chile`,
+      context: `Laboratorio de Interacción Digital + Laboratorio Digital UDP · Festival MASSI`,
+      role: {
+        en: `Design and interaction, with Tomás Zambrano Sepúlveda`,
+        es: `Diseño e interacción, junto a Tomás Zambrano Sepúlveda`,
+      },
+      tools: `TouchDesigner, LiDAR`,
+      text: {
+        en: `A wall becomes a touch surface for exploring an archive of 600 personal photographs by residents of Santiago’s República and Ejército neighbourhoods. Visitors filter the images by category and enlarge them, to see what people choose to record of their everyday lives in the 21st century, now that technology makes recording easier.`,
+        es: `Un muro se vuelve táctil para explorar un archivo de 600 fotografías personales de vecinos y vecinas de los barrios República y Ejército. El público filtra las imágenes por categoría y las amplía, para ver qué registra la gente de su vida cotidiana en el siglo XXI, cuando la tecnología hace más fácil registrar.`,
+      },
+      images: [{ src: `img/chile-intimo/00.jpg`, w: 2400, h: 1350 }],
+    },
+    {
+      n: `02`,
       slug: `congreso-futuro`,
       title: `Museo Congreso Futuro`,
       year: 2026,
@@ -84,7 +105,7 @@ var e = [
       ],
     },
     {
-      n: `02`,
+      n: `03`,
       slug: `cyfer`,
       title: `CYFER`,
       year: 2025,
@@ -122,7 +143,7 @@ var e = [
       ],
     },
     {
-      n: `03`,
+      n: `04`,
       slug: `zahori`,
       title: `Zahorí`,
       year: 2025,
@@ -158,7 +179,7 @@ var e = [
       ],
     },
     {
-      n: `04`,
+      n: `05`,
       slug: `bienal-arquitectura`,
       title: `Bienal de Arquitectura`,
       year: 2025,
@@ -189,7 +210,7 @@ var e = [
       ],
     },
     {
-      n: `05`,
+      n: `06`,
       slug: `this-is-a-sensitive-world`,
       title: `This is a sensitive world`,
       year: 2025,
@@ -273,7 +294,7 @@ var e = [
       ],
     },
     {
-      n: `06`,
+      n: `07`,
       slug: `fugas-de-lo-nuestro`,
       title: `Fugas de lo nuestro`,
       year: 2024,
@@ -309,7 +330,7 @@ var e = [
       ],
     },
     {
-      n: `07`,
+      n: `08`,
       slug: `callana`,
       title: `Callana, cuerpo manchado`,
       year: 2024,
@@ -344,7 +365,7 @@ var e = [
       ],
     },
     {
-      n: `08`,
+      n: `09`,
       slug: `frecuente-sincronico`,
       title: `Frecuente sincrónico`,
       year: 2025,
@@ -372,7 +393,7 @@ var e = [
       ],
     },
     {
-      n: `09`,
+      n: `10`,
       slug: `laser-explorations`,
       title: `Laser explorations`,
       year: 2025,
